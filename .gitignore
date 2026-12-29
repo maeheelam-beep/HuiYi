@@ -1,0 +1,36 @@
+# Download with python3 scripts/setup-assets.py
+/.asset-cache/
+/ASR/Frameworks/
+/ASR/Models/
+
+# Xcode, macOS and local builds
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+.build/
+build/
+*.app/
+*.dSYM/
+*.xcarchive/
+*.xcresult/
+*.ipa
+__pycache__/
+*.pyc
+
+# Signing, credentials, recordings and device exports
+.env
+.env.*
+*.key
+*.p8
+*.p12
+*.pem
+*.mobileprovision
+*.provisionprofile
+*.xcconfig
+*.wav
+*.m4a
+*.caf
+*.xcappdata/
+
+/ASR/.setup-*/
