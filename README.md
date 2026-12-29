@@ -1,65 +1,129 @@
-![会意 · 对方说，你看字幕。打字，就能回应。](docs/banner.png)
+![会意，手机上看字幕，打字给对方看](docs/banner.png)
 
 # 会意 · HuiYi
 
-[English](README.en.md)　·　[使用指南](docs/GUIDE.zh-CN.md)　·　[自己构建](#自己构建)　·　[分享海报](docs/poster.png)
+**对方说话，手机上就会出字。你打字，给对方看。**
 
-**一款为聋人和听障人士设计的原生 iPhone 对话工具。** 对方说话时，会意把普通话和英语实时转成字幕。你可以边看边打字，把回复放大给对方看，整个过程只用一个界面。
+会意是给聋人和听障朋友用的 iPhone 应用。普通话和英语可以混着说。看字幕、打字都不用联网。
 
-iOS 17+　/　SwiftUI　/　中英混合转写　/　本机识别　/　简体中文界面
+[看全部 24 张图](docs/screenshots/README.md)　·　[怎么安装](#怎么安装)　·　[English](README.en.md)　·　[分享海报](docs/poster.png)
 
-## 从一句「请对着手机说话」开始
-
-<table>
-  <tr>
-    <td width="33%"><img src="docs/screenshots/invite.png" alt="黑底大字提示对方朝手机说话，附有英文说明"></td>
-    <td width="33%"><img src="docs/screenshots/conversation.png" alt="对方的语音在左边转成中英字幕，我的打字回复显示在右边"></td>
-    <td width="33%"><img src="docs/screenshots/reply.png" alt="双击回复后，全屏展示下午两点可以吗"></td>
-  </tr>
-  <tr>
-    <td><strong>01　给对方看提示</strong><br>把屏幕转过去，解释你会看字幕、打字回应。</td>
-    <td><strong>02　在同一屏交谈</strong><br>看音波确认收音。对方说的话在左边，自己的回复在右边。</td>
-    <td><strong>03　放大刚才的回复</strong><br>双击「我」的气泡，全屏给对方看。再双击，回到对话。</td>
-  </tr>
-</table>
-
-走到窗口办事时，点「只转写」即可看字幕。两个人隔桌坐着，也可以切换到桌面展示，让对方从另一侧读到你的回复。
-
-## 没跟上的那几句，可以回来再看
+## 第一次用，怎么开始？
 
 <table>
   <tr>
-    <td width="33%"><img src="docs/screenshots/catch-up.png" alt="现场最新字幕和刚才三分钟的重点分开显示"></td>
-    <td width="33%"><img src="docs/screenshots/plan.png" alt="看展的时间地点事件与确认状态分行列出，可跳回原句"></td>
-    <td width="33%"><img src="docs/screenshots/minutes.png" alt="会议纪要含结论、可展开的议题、与我有关的事项和待办"></td>
+    <td width="50%" valign="top"><b>只想看字幕</b><br>点「只转写」。第一次用时，允许会意使用麦克风。</td>
+    <td width="50%" valign="top"><b>对方不知道该怎么做</b><br>在首页点「给对方看提示」，把手机转过去。双击屏幕回来。</td>
   </tr>
   <tr>
-    <td><strong>补看刚才</strong><br>回看最近 1、3 或 5 分钟的字幕。需要时再请 AI 整理重点。</td>
-    <td><strong>日常复盘</strong><br>把时间、地点、事件和状态分开。点「原句」核对细节。</td>
-    <td><strong>会议纪要</strong><br>展开议题查看讨论经过，核对决定和变更，勾选待办。</td>
+    <td align="center" valign="top" width="50%"><a href="docs/screenshots/home.png"><img src="docs/screenshots/home.png" width="308" alt="首页下方有只转写、录音并转写和打字框"></a></td>
+    <td align="center" valign="top" width="50%"><a href="docs/screenshots/invite.png"><img src="docs/screenshots/invite.png" width="308" alt="中英文提示，请对着手机说话，我看字幕打字回复您"></a></td>
   </tr>
 </table>
 
-图片取自 iPhone 13 Pro 模拟器。对话、音量和 AI 结果为演示数据，未使用真实录音。[查看全部截图](docs/screenshots) · [获取分享素材](docs/SHARE.md)
+## 对方问「我们几点见？」
 
-- **后台转写**　先在前台启动麦克风。切换应用或锁屏时可以继续转写，回来时优先从错过的第一句接着读。电话、麦克风被占用或系统结束进程可能中断收音。
-- **多人模式（实验）**　在本机尝试按说话人分段。点标签可手动更正。抢话和短句仍可能分错，标签不代表真实身份。
-- **录音与原句**　征得同意后可录音。支持仅保存文字、保留原声、标记重点和搜索。点原句定位，点播放才会出声。
-- **可读性**　支持调整字幕大小、减少动态效果和关闭触感。收音状态同时有文字和视觉提示。
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>点底下的打字框</b><br>写上「下午两点可以吗？」，再点「展示」。</td>
+    <td width="50%" valign="top"><b>对方就能看大字</b><br>双击大字回到对话。想再给对方看一次，双击右边的回复气泡。</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%"><a href="docs/screenshots/typing.png"><img src="docs/screenshots/typing.png" width="308" alt="中文键盘上方的输入框里写着下午两点可以吗"></a></td>
+    <td align="center" valign="top" width="50%"><a href="docs/screenshots/reply.png"><img src="docs/screenshots/reply.png" width="308" alt="黑底大字显示下午两点可以吗"></a></td>
+  </tr>
+</table>
 
-## 隐私和使用边界
+## 边看边回，不用换 App
 
-| 功能 | 数据怎么处理 |
-| --- | --- |
-| 实时字幕、说话人区分、打字和录音 | 在 iPhone 上处理。模型随构建打包，日常转写无需联网或 API 密钥。「只转写」不保存原声。 |
-| 已保存的记录 | 存在本机，排除在应用的 iCloud 云备份之外。卸载前请留意本机记录。多任务预览可能显示字幕和草稿。 |
-| 可选的 DeepSeek 功能 | 需要自己的 API Key，保存在钥匙串。确认后发送预览的文字。复盘和补看会带编号，说话人标签默认关闭。长会议会多次请求，并另发分段要点进行合并。请求可能计费。 |
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>对方说的在哪儿？</b><br>左边是对方说的话，右边带「我」的气泡是你的回复。</td>
+    <td width="50%" valign="top"><b>不想每次都打字？</b><br>点输入框左边的「＋」，再点「请再说一遍」，就不用一个字一个字打了。</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%"><a href="docs/screenshots/conversation.png"><img src="docs/screenshots/conversation.png" width="308" alt="看展对话中，最新一句是一楼 lobby 见"></a></td>
+    <td align="center" valign="top" width="50%"><a href="docs/screenshots/shortcuts.png"><img src="docs/screenshots/shortcuts.png" width="308" alt="输入框上方展开常用语、切到桌面和补看刚才"></a></td>
+  </tr>
+</table>
 
-应用不会把录音或未展示的草稿发给 DeepSeek。请在确认前排除验证码、卡号、病历号等敏感内容。识别和 AI 都可能出错，尤其是姓名、数字、否定词和责任归属。重要事项请核对原话。
+## 刚才没看清，能再看一遍吗？
 
-## 自己构建
+**可以。只看原话就行，不用开 AI。** 补看的时候，对方接着说，你也能看到新字幕。
 
-这是 **1.7.1（17）源码版**，需要 Mac 和支持目标设备的 Xcode。首次准备资源需要 Python 3.9+ 和网络，脚本只用标准库。
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>先看原话</b><br>点「…」或「＋」→「补看刚才」。选最近 1、3 或 5 分钟。</td>
+    <td width="50%" valign="top"><b>想让 AI 帮忙整理</b><br>先看清要发的文字，再点「确认发送给 DeepSeek」。点「查看原句」就能核对。</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%"><a href="docs/screenshots/catch-up-preview.png"><img src="docs/screenshots/catch-up-preview.png" width="308" alt="预览最近三分钟的四句话，顶部另有最新字幕"></a></td>
+    <td align="center" valign="top" width="50%"><a href="docs/screenshots/catch-up.png"><img src="docs/screenshots/catch-up.png" width="308" alt="刚才的重点、时间变化和待确认的问题分开显示"></a></td>
+  </tr>
+</table>
+
+## 想把这次对话留下来？
+
+**「只转写」结束后不会保存。** 想回头再看，先征得对方同意，再开录音。
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>先开录音</b><br>点「录音并转写」并确认。看到「录音中」就开始了。</td>
+    <td width="50%" valign="top"><b>聊完记得点「结束」</b><br>想保留声音就选「录音和文字」，不想留声音就选「仅文字」。最后点「保存到记录」。</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%"><a href="docs/screenshots/recording.png"><img src="docs/screenshots/recording.png" width="308" alt="屏幕上方显示录音中和时长，右上角有结束按钮"></a></td>
+    <td align="center" valign="top" width="50%"><a href="docs/screenshots/save.png"><img src="docs/screenshots/save.png" width="308" alt="结束后选择保留声音和文字，或只保留文字"></a></td>
+  </tr>
+</table>
+
+## 看完病、办完事，怕记不住？
+
+点首页左上角的时钟，打开保存的对话。选「AI 复盘」→「日常复盘」，选好原话，预览后再确认。
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>下次复诊带什么？</b><br>复诊时间和要带的东西，分行列出来。药名、用量要跟医生确认。</td>
+    <td width="50%" valign="top"><b>去银行要带什么？</b><br>金额、手续费、办理条件和材料分开看。重要的数字要跟银行核对。</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%"><a href="docs/screenshots/checkup.png"><img src="docs/screenshots/checkup.png" width="308" alt="虚构复诊示例，列出时间、检查报告和签到提醒"></a></td>
+    <td align="center" valign="top" width="50%"><a href="docs/screenshots/bank.png"><img src="docs/screenshots/bank.png" width="308" alt="虚构银行业务示例，金额和免手续费的条件分行显示"></a></td>
+  </tr>
+</table>
+
+## 好几个人一起开会呢？
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>几个人一起聊</b><br>开始前选「多人」。A、B 表示不同的人。分错了，点标签就能改。</td>
+    <td width="50%" valign="top"><b>开完会，想看重点</b><br>打开记录，点「AI 复盘」→「会议纪要」。选好要整理的原话，确认后再生成。</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%"><a href="docs/screenshots/speakers.png"><img src="docs/screenshots/speakers.png" width="308" alt="现场字幕上方有说话人 A 和说话人 B 标签"></a></td>
+    <td align="center" valign="top" width="50%"><a href="docs/screenshots/minutes.png"><img src="docs/screenshots/minutes.png" width="308" alt="会议概览下方是议题、与我有关和待办"></a></td>
+  </tr>
+</table>
+
+**还想看别的用法？** [点这里看完整图解](docs/screenshots/README.md)，包括怎么把字调大、隔着桌子聊、标记重点和找回记录。
+
+截图来自 iPhone 13 Pro 模拟器。对话、音量和 AI 结果都是演示用的。
+
+## 有几件事，先说清楚
+
+- **切到微信或锁屏后，手机还会继续收音。** 不想继续就点暂停或结束。来电话时，收音可能中断。
+- **记录存在这台手机里。** 卸载应用会删掉记录。切换应用时，别人可能看见你的字幕和草稿。
+- **AI 可以不用。** 想用时，要填自己的 DeepSeek 密钥。确认后，选中的文字才会发给 DeepSeek。长会议会分几次发送，并再发一次整理出的要点，可能收费。录音和没展示的草稿不会发过去。
+- **别把密码、验证码、完整卡号和病历号发给 AI。** 字幕和 AI 都可能出错。药名、金额、时间等重要内容，请点「原句」再核对。
+
+## 怎么安装
+
+这里提供的是 **1.7.1 源码**。需要用 Mac 上的 Xcode 安装到 iPhone，支持 iOS 17 及以上。下载 ZIP 后，不能直接在手机上点开安装。
+
+[一步步看安装方法](docs/BUILD.md)　·　[下载源码](https://github.com/maeheelam-beep/HuiYi/releases/latest)　·　[使用说明](docs/GUIDE.zh-CN.md)
+
+<details>
+<summary>会用 Xcode？点这里看命令和依赖</summary>
 
 ```sh
 git clone https://github.com/maeheelam-beep/HuiYi.git
@@ -69,16 +133,10 @@ python3 scripts/setup-assets.py --verify-only
 open Duologue.xcodeproj
 ```
 
-1. 资源脚本从上游获取固定版本的模型和框架，首次约下载 237 MB，展开约 445 MB。脚本核对 SHA-256，校验失败会停止。预留额外的缓存和构建空间。
-2. 选择 **Duologue** Scheme。可以先在模拟器查看界面。要装到 iPhone，请在 **Signing & Capabilities** 选择自己的 Team 和唯一的 Bundle Identifier，再运行。
-3. 第一次启动转写时允许麦克风访问。建议先试「只转写」，无需配置 AI。
+需要 Python 3.9 或更高版本。首次下载约 237 MB。选择 Duologue Scheme，设置自己的 Team 和唯一的 Bundle Identifier。可运行 `bash Tests/check.command` 做离线检查。
 
-准备好资源后，可运行 `bash Tests/check.command` 执行本地回归检查和无签名 iPhone 编译。测试使用合成数据与模拟响应。详细说明见[构建和验证](docs/BUILD.md)。
+使用 [X-ASR](https://github.com/Gilgamesh-J/X-ASR)、[sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)、[ONNX Runtime](https://github.com/microsoft/onnxruntime) 和 [LS-EEND](https://github.com/Audio-WestlakeU/FS-EEND)。[依赖来源](ASR/Notices/Sources.txt) · [第三方许可](ASR/Notices)
 
-## 组件和来源
+</details>
 
-- [X-ASR](https://github.com/Gilgamesh-J/X-ASR) 和 [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) 提供中英流式识别。[ONNX Runtime](https://github.com/microsoft/onnxruntime) 在本地运行模型。
-- [LS-EEND](https://github.com/Audio-WestlakeU/FS-EEND) 与 [FluidInference 的 Core ML 转换版本](https://huggingface.co/FluidInference/ls-eend-coreml) 用于实验性多人区分。
-- [依赖版本与校验值](ASR/Notices/Sources.txt)　·　[第三方许可](ASR/Notices)
-
-如果你试过会意，欢迎在 [Issues](https://github.com/maeheelam-beep/HuiYi/issues) 说说哪一步不顺手。写明设备、系统和复现步骤即可。请用虚构对白替代私人记录。
+遇到问题，欢迎[告诉我们哪一步卡住了](https://github.com/maeheelam-beep/HuiYi/issues)。请用虚构的例子，别贴私人对话。
