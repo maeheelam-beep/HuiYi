@@ -830,8 +830,9 @@ struct HistorySummarySelection: View {
                     payload(draft, at: index)
                     Divider()
                 }
-                ForEach(draft.lines.indices, id: \.self) { index in
-                    let line = draft.lines[index]
+                // The payload controls above use integer IDs. Give each sentence
+                // its stable transcript ID so the lazy stack cannot conflate them.
+                ForEach(Array(draft.lines.enumerated()), id: \.element.id) { index, line in
                     HStack(alignment: .firstTextBaseline, spacing: 10) {
                         if !draft.needsMerge {
                             Text("\(index + 1)").font(.footnote.monospacedDigit()).foregroundStyle(.secondary)
