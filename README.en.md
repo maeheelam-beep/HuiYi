@@ -20,6 +20,21 @@ Imagine making plans at a museum. You can read a suggestion as it comes in, type
 - **Keep what matters.** With permission, record a conversation and save the text alone or keep the audio too. Bookmark a line, search saved conversations, and jump to the source of a summary.
 - **Review a meeting.** Expand topics, check decisions and changes, and tick off tasks. Speaker labels are experimental and editable. They do not identify people.
 
+## Want help wording a reply?
+
+After the other person speaks, tap **+ → 帮我回复**. Check the one line shown and confirm before it goes to DeepSeek. Choose a suggestion, edit it, then tap **展示** to show it. If you have already started typing, you can append the suggestion or replace your draft.
+
+<table>
+<tr>
+<td width="50%"><img src="docs/screenshots/ai-reply-preview.png" width="308" alt="Only the question about when to meet is selected for DeepSeek"></td>
+<td width="50%"><img src="docs/screenshots/ai-replies.png" width="308" alt="Three editable suggestions for when to meet"></td>
+</tr>
+</table>
+
+For first-time setup, open **… → 设置 → DeepSeek**, enter your personal API key, and tap **保存到本机**. AI requests require a network connection and may cost money. Live captions and typing work without a key.
+
+[Illustrated AI guide in Chinese](docs/screenshots/README.md#ai-怎么用) · [AI guide PDF in Chinese](docs/screenshots/HuiYi-AI.pdf)
+
 ## What stays on the phone
 
 Captions, audio capture, and speaker separation run on the device. Basic use requires no account, API key, or runtime download. App-switcher previews can show captions and drafts.

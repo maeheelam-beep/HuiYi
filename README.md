@@ -6,7 +6,7 @@
 
 会意是给聋人和听障朋友用的 iPhone 应用。普通话和英语可以混着说。看字幕、打字都不用联网。
 
-[看全部 24 张图](docs/screenshots/README.md)　·　[手机大图版 PDF](docs/screenshots/HuiYi-guide.pdf)　·　[怎么安装](#怎么安装)　·　[English](README.en.md)　·　[分享海报](docs/poster.png)
+[AI 怎么用](docs/screenshots/README.md#ai-怎么用)　·　[看全部 36 张图](docs/screenshots/README.md)　·　[手机大图版 PDF](docs/screenshots/HuiYi-guide.pdf)　·　[怎么安装](#怎么安装)　·　[English](README.en.md)　·　[分享海报](docs/poster.png)
 
 ## 第一次用，怎么开始？
 
@@ -47,7 +47,30 @@
   </tr>
 </table>
 
-## 刚才没看清，能再看一遍吗？
+## AI 能帮我做什么？
+
+**帮你想怎么回话、补看漏掉的几句、记住约好的时间，还能列出会上说的待办。** 只看字幕和打字，不用开 AI。
+
+第一次用 AI，点「…」→「设置」→「DeepSeek」，填自己的 API Key。使用 AI 需要联网，可能收费。[看设置图](docs/screenshots/README.md#第一次用-ai)　·　[只看 AI 图解 PDF](docs/screenshots/HuiYi-AI.pdf)
+
+### 不知道怎么回？让 AI 给你几个选择
+
+等对方说完，在输入框旁点「＋」→「帮我回复」。
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>先看要发哪句话</b><br>这里是「我们几点见？」只有你点确认，才会把这句话发给 DeepSeek。</td>
+    <td width="50%" valign="top"><b>挑一句，还能改</b><br>比如选「下午两点可以吗？」它先放进打字框。你点「展示」后，对方才会看到大字。</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%"><a href="docs/screenshots/ai-reply-preview.png"><img src="docs/screenshots/ai-reply-preview.png" width="308" alt="帮我回复的确认页，只选中对方说的我们几点见"></a></td>
+    <td align="center" valign="top" width="50%"><a href="docs/screenshots/ai-replies.png"><img src="docs/screenshots/ai-replies.png" width="308" alt="回复建议中有下午两点可以吗、你几点方便等三种说法"></a></td>
+  </tr>
+</table>
+
+已经打了一半？可以把建议接在后面，也能换掉原来的草稿。[看看怎么选](docs/screenshots/ai-draft.png)
+
+### 刚才没看清，能再看一遍吗？
 
 **可以。只看原话就行，不用开 AI。** 补看的时候，对方接着说，你也能看到新字幕。
 
@@ -105,6 +128,8 @@
   </tr>
 </table>
 
+[看怎么选原话](docs/screenshots/README.md#整理日常对话)　·　[看长会议要发几次](docs/screenshots/README.md#整理会议内容)　·　[看谁负责、哪天做完](docs/screenshots/README.md#查决定和待办)
+
 **还想看别的用法？** [点这里看完整图解](docs/screenshots/README.md)，包括怎么把字调大、隔着桌子聊、标记重点和找回记录。
 
 截图来自 iPhone 13 Pro 模拟器。对话、音量和 AI 结果都是演示用的。
@@ -118,7 +143,9 @@
 
 ## 怎么安装
 
-这里提供的是 **1.7.1 源码**。需要用 Mac 上的 Xcode 安装到 iPhone，支持 iOS 17 及以上。下载 ZIP 后，不能直接在手机上点开安装。
+1.7.2 修复了复盘确认页可能漏显示开头几句的问题。建议旧版用户先更新再用 AI 复盘。
+
+这里提供的是 **1.7.2 源码**。需要用 Mac 上的 Xcode 安装到 iPhone，支持 iOS 17 及以上。下载 ZIP 后，不能直接在手机上点开安装。
 
 [一步步看安装方法](docs/BUILD.md)　·　[下载源码](https://github.com/maeheelam-beep/HuiYi/releases/latest)　·　[使用说明](docs/GUIDE.zh-CN.md)
 
