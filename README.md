@@ -6,7 +6,7 @@
 
 会意是给聋人和听障朋友用的 iPhone 应用。普通话和英语可以混着说。看字幕、打字都不用联网。
 
-[看全部 24 张图](docs/screenshots/README.md)　·　[怎么安装](#怎么安装)　·　[English](README.en.md)　·　[分享海报](docs/poster.png)
+[看全部 24 张图](docs/screenshots/README.md)　·　[手机大图版 PDF](docs/screenshots/HuiYi-guide.pdf)　·　[怎么安装](#怎么安装)　·　[English](README.en.md)　·　[分享海报](docs/poster.png)
 
 ## 第一次用，怎么开始？
 
@@ -96,7 +96,7 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top"><b>几个人一起聊</b><br>开始前选「多人」。A、B 表示不同的人。分错了，点标签就能改。</td>
+    <td width="50%" valign="top"><b>几个人一起聊</b><br>开始前选「多人」。手机会试着分清谁在说话。分错了，点 A、B 标签就能改。</td>
     <td width="50%" valign="top"><b>开完会，想看重点</b><br>打开记录，点「AI 复盘」→「会议纪要」。选好要整理的原话，确认后再生成。</td>
   </tr>
   <tr>
